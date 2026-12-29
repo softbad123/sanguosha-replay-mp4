@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "三国杀网页版 · 录像导出 MP4",
+  "version": "1.5",
+  "author": "@softbad123",
+  "homepage_url": "https://github.com/softbad123",
+  "description": "作者 @softbad123。在三国杀网页版内读取最近 30 局战绩与收藏对局，按官方引擎校准座次与先后手后导出带声音的 MP4：支持后台静默渲染与当前窗口实时渲染，输出帧率可选 30/60 FPS（最低 30 FPS），画质、倍速（0.5~8×）、编码偏好、音频码率与结尾时长可在设置页调节，成片不含回放操作条与插件浮层。",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://web.sanguosha.com/*"
+      ],
+      "js": [
+        "mp4-muxer.min.js",
+        "data.js",
+        "exporter.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ]
+}
