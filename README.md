@@ -319,7 +319,7 @@ v3.2.3 已有能力保持不变：主页面保持大厅不动、没有全屏遮�
 ## 安装（Chrome / Edge）
 
 1. 地址栏打开 `chrome://extensions`（Edge 为 `edge://extensions`），打开右上角 **开发者模式**；
-2. 点击 **加载已解压的扩展程序**，选择本仓库中含 `manifest.json` 的 `extension` 目录（或解压 Releases 中的 `浏览器插件_录像导出MP4.zip` 后选解压目录）；
+2. 点击 **加载已解压的扩展程序**，选择本仓库中含 `manifest.json` 的 `extension` 目录（或解压 Releases 中的 `sanguosha-replay-mp4-extension-v1.5.zip` 后选解压目录）；
 3. 打开或刷新 `https://web.sanguosha.com` 并登录，进入游戏大厅；
 4. 页面出现 **「录像导出」** 面板，自动读取战绩列表。
 
